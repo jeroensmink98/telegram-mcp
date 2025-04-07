@@ -13,7 +13,7 @@ export class TelegramApi {
     this.api.on("message", (msg) => {});
   }
 
-  public async sendMessage(chatId: string, message: string) {
+  public async sendMessage(message: string) {
     try {
       await this.api.sendMessage(this.chatId, message);
     } catch (error) {
