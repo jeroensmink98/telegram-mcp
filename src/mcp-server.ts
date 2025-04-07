@@ -29,7 +29,7 @@ server.tool(
   async (args, _extra) => {
     process.stderr.write(`Sending message to telegram: ${args.message}\n`);
     try {
-      await telegramApi.sendMessage(CHAT_ID, args.message);
+      await telegramApi.sendMessage(args.message);
       return {
         content: [{ type: "text", text: String("message sent") }],
       };
